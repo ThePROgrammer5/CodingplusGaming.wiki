@@ -1,3 +1,5 @@
+![smash karts](https://scribble-io.online/upload/imgs/smash-karts.png)
+
 # Want to finally smash your first kart?
 
 **try the sneak up!**
