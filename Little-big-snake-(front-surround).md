@@ -1,3 +1,5 @@
+![little big snake](https://littlebigsnake.com/img/sharing_img.png)
+
 # Want to finally pop your first snake?
 
 **try the front surround!**
