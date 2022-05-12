@@ -5,7 +5,7 @@
 
 ## **Step #1 find pray**
 
-find a small, but not too small snake, away from other snakes. make sure to not loos your snake.
+find a small, but not too small snake, away from other snakes. make sure to not loose your snake.
 
 ![small snake](https://www.run3freegame.com/data/image/little-big-snake.jpg)
 
